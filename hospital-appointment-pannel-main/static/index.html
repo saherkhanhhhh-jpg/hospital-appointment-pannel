@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eharkhan Hospital - Book appointments, skip the wait. Real-time queue tracking for a shorter, smarter healthcare experience.">
+  <title>Eharkhan Hospital — Shorter Queue, Smarter Care</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="main-navbar">
+    <div class="container">
+      <a href="/" class="navbar-brand">
+        <span class="brand-icon">🏥</span>
+        Eharkhan Hospital
+      </a>
+      <button class="navbar-toggle" id="navbar-toggle">☰</button>
+      <ul class="navbar-links" id="navbar-links">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/book.html">Book Appointment</a></li>
+        <li><a href="/queue.html">Queue Status</a></li>
+        <li><a href="/admin/login.html" class="btn btn-outline btn-sm">Admin Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🚀 Eharkhan Hospital — Smart Queue System</div>
+      <h1>Skip the Wait,<br><span class="text-gradient">Get Treated Faster</span></h1>
+      <p>Book your appointment online, track your queue position in real-time, and spend less time in waiting rooms. Healthcare made efficient.</p>
+      <div class="hero-actions">
+        <a href="/book.html" class="btn btn-primary btn-lg" id="hero-book-btn">📅 Book Appointment</a>
+        <a href="/queue.html" class="btn btn-secondary btn-lg" id="hero-queue-btn">📊 View Queue</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STATS ═══ -->
+  <section class="container">
+    <div class="stats-bar" id="home-stats" aria-live="polite">
+      <div class="stat-item">
+        <div class="stat-number" id="stat-appts-today">—</div>
+        <div class="stat-label">Appointments today</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" id="stat-docs-live">—</div>
+        <div class="stat-label">Expert doctors</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" id="stat-depts-live">—</div>
+        <div class="stat-label">Departments</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" id="stat-done-live">—</div>
+        <div class="stat-label">Completed today</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="features" id="features">
+    <div class="container text-center">
+      <div class="section-subtitle">Why Eharkhan Hospital</div>
+      <h2>A Smarter Way to Manage<br><span class="text-gradient">Your Healthcare Visits</span></h2>
+      <div class="features-grid">
+        <div class="card feature-card" id="feature-book">
+          <div class="card-icon">📅</div>
+          <h3>Easy Online Booking</h3>
+          <p>Select your department, choose a doctor, pick a time — all in under a minute. No phone calls needed.</p>
+        </div>
+        <div class="card feature-card" id="feature-queue">
+          <div class="card-icon">📊</div>
+          <h3>Real-Time Queue Tracking</h3>
+          <p>See your live position in the queue. Know exactly when it's your turn — no more guessing.</p>
+        </div>
+        <div class="card feature-card" id="feature-admin">
+          <div class="card-icon">🛡️</div>
+          <h3>Powerful Admin Panel</h3>
+          <p>Manage doctors, departments, and queues from one dashboard. Update statuses in real-time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ HOW IT WORKS ═══ -->
+  <section class="features" id="how-it-works">
+    <div class="container text-center">
+      <div class="section-subtitle">How It Works</div>
+      <h2>Three Simple Steps to<br><span class="text-gradient">Skip the Line</span></h2>
+      <div class="features-grid mt-4">
+        <div class="card feature-card">
+          <div class="card-icon" style="background:rgba(59,130,246,0.15);color:var(--accent-blue)">1️⃣</div>
+          <h3>Choose & Book</h3>
+          <p>Pick your department, select a doctor, and book your preferred date and time slot online.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="card-icon" style="background:rgba(139,92,246,0.15);color:var(--accent-purple)">2️⃣</div>
+          <h3>Get Queue Number</h3>
+          <p>Receive your queue number instantly. Track your position live from anywhere.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="card-icon" style="background:rgba(16,185,129,0.15);color:var(--accent-emerald)">3️⃣</div>
+          <h3>Visit On Time</h3>
+          <p>Arrive when it's nearly your turn. Spend time at home, not in the waiting room.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section class="features">
+    <div class="container text-center">
+      <div class="card-flat" style="padding:60px 40px;border-radius:var(--radius-xl);background:linear-gradient(135deg, rgba(0,212,170,0.08) 0%, rgba(0,180,216,0.08) 100%);border:1px solid var(--border-accent);">
+        <h2>Ready to Skip the Queue?</h2>
+        <p style="max-width:500px;margin:12px auto 32px;">Book your appointment now and experience faster, smarter healthcare.</p>
+        <a href="/book.html" class="btn btn-primary btn-lg" id="cta-book-btn">Book Now — It's Free →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Eharkhan Hospital — Shorter Queue, Smarter Care. Built for better healthcare.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async function () {
+      try {
+        var r = await fetch('/api/public/stats');
+        if (!r.ok) return;
+        var s = await r.json();
+        var a = document.getElementById('stat-appts-today');
+        var d = document.getElementById('stat-docs-live');
+        var p = document.getElementById('stat-depts-live');
+        var c = document.getElementById('stat-done-live');
+        if (a) a.textContent = s.appointments_today != null ? s.appointments_today : '—';
+        if (d) d.textContent = s.doctors != null ? s.doctors : '—';
+        if (p) p.textContent = s.departments != null ? s.departments : '—';
+        if (c) c.textContent = s.completed_today != null ? s.completed_today : '—';
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>
